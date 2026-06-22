@@ -1,0 +1,7 @@
+python-telegram-bot[job-queue]>=21.0
+scrapling[fetchers]
+httpx
+aiosqlite
+python-dotenv
+python-dateutil
+deep-translator
